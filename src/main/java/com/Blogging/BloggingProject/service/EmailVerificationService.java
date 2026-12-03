@@ -83,17 +83,37 @@ public class EmailVerificationService {
                     "Invalid verification token");
         }
 
-        EmailVerificationToken token = tokenRepo
-                .findByTokenHash(tokenGenerator.hash(rawToken))
+        String tokenHash = tokenGenerator.hash(rawToken);
+
+        int userId = tokenRepo
+                .findUserIdByTokenHash(tokenHash)
                 .orElseThrow(() -> new IllegalArgumentException(
                         "Invalid or already used verification token"));
 
+        User lockedUser = userRepo
+                .findByIdForUpdate(userId)
+                .orElseThrow(() -> new IllegalArgumentException(
+                        "Invalid verification token"));
+
+        EmailVerificationToken token = tokenRepo
+                .findByTokenHash(tokenHash)
+                .orElseThrow(() -> new IllegalArgumentException(
+                        "Invalid or already used verification token"));
+
+        if (token.getUser().getId() != userId ||
+                lockedUser.isEmailVerified()) {
+
+            throw new IllegalArgumentException(
+                    "Invalid or already used verification token");
+        }
+
         if (!Instant.now().isBefore(token.getExpiresAt())) {
+
             throw new IllegalArgumentException(
                     "Verification link has expired");
         }
 
-        token.getUser().setEmailVerified(true);
+        lockedUser.setEmailVerified(true);
 
         tokenRepo.delete(token);
     }

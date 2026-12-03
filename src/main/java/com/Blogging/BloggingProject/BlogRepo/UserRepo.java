@@ -1,9 +1,7 @@
 package com.Blogging.BloggingProject.BlogRepo;
 
 import com.Blogging.BloggingProject.model.User;
-import jakarta.persistence.LockModeType;
 import org.springframework.data.jpa.repository.JpaRepository;
-import org.springframework.data.jpa.repository.Lock;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
 
@@ -19,7 +17,11 @@ public interface UserRepo extends JpaRepository<User, Integer> {
 
     Optional<User> findByEmail(String email);
 
-    @Lock(LockModeType.PESSIMISTIC_WRITE)
-    @Query("SELECT u FROM User u WHERE u.id = :id")
+    @Query(value = """
+            SELECT *
+            FROM users
+            WHERE id = :id
+            FOR UPDATE
+            """, nativeQuery = true)
     Optional<User> findByIdForUpdate(@Param("id") int id);
 }

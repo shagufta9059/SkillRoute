@@ -1,9 +1,7 @@
 package com.Blogging.BloggingProject.BlogRepo;
 
 import com.Blogging.BloggingProject.model.EmailVerificationToken;
-import jakarta.persistence.LockModeType;
 import org.springframework.data.jpa.repository.JpaRepository;
-import org.springframework.data.jpa.repository.Lock;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
 
@@ -20,10 +18,21 @@ public interface EmailVerificationTokenRepo
     Optional<Integer> findUserIdByTokenHash(
             @Param("tokenHash") String tokenHash);
 
-    @Lock(LockModeType.PESSIMISTIC_WRITE)
+    @Query(value = """
+            SELECT *
+            FROM email_verification_tokens
+            WHERE token_hash = :tokenHash
+            FOR UPDATE
+            """, nativeQuery = true)
     Optional<EmailVerificationToken> findByTokenHash(
-            String tokenHash);
+            @Param("tokenHash") String tokenHash);
 
-    @Lock(LockModeType.PESSIMISTIC_WRITE)
-    Optional<EmailVerificationToken> findByUser_Id(int userId);
+    @Query(value = """
+            SELECT *
+            FROM email_verification_tokens
+            WHERE user_id = :userId
+            FOR UPDATE
+            """, nativeQuery = true)
+    Optional<EmailVerificationToken> findByUser_Id(
+            @Param("userId") int userId);
 }
