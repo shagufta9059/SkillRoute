@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>DSA Practice - SkillRoute</title>
+</head>
+<body>
+
+<a th:href="@{/goals}">My Goals</a>
+
+<h1>DSA Practice Roadmap</h1>
+
+<div th:each="topic : ${topics}">
+
+    <h3 th:text="${topic.sequenceOrder + '. ' + topic.name}"></h3>
+
+    <a th:href="@{/practice/topic/{id}(id=${topic.id})}">
+        Start Practice
+    </a>
+
+    <hr>
+
+</div>
+
+</body>
+</html>

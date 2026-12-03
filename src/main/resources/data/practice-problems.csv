@@ -1,0 +1,151 @@
+topicOrder;topicName;problemOrder;problemNumber;title;difficulty;url
+1;Array and String;1;88;Merge Sorted Array;EASY;https://leetcode.com/problems/merge-sorted-array/
+1;Array and String;2;27;Remove Element;EASY;https://leetcode.com/problems/remove-element/
+1;Array and String;3;26;Remove Duplicates from Sorted Array;EASY;https://leetcode.com/problems/remove-duplicates-from-sorted-array/
+1;Array and String;4;169;Majority Element;EASY;https://leetcode.com/problems/majority-element/
+1;Array and String;5;121;Best Time to Buy and Sell Stock;EASY;https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
+1;Array and String;6;13;Roman to Integer;EASY;https://leetcode.com/problems/roman-to-integer/
+1;Array and String;7;58;Length of Last Word;EASY;https://leetcode.com/problems/length-of-last-word/
+1;Array and String;8;14;Longest Common Prefix;EASY;https://leetcode.com/problems/longest-common-prefix/
+1;Array and String;9;28;Find the Index of the First Occurrence in a String;EASY;https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/
+1;Array and String;10;80;Remove Duplicates from Sorted Array II;MEDIUM;https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/
+1;Array and String;11;189;Rotate Array;MEDIUM;https://leetcode.com/problems/rotate-array/
+1;Array and String;12;122;Best Time to Buy and Sell Stock II;MEDIUM;https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/
+1;Array and String;13;55;Jump Game;MEDIUM;https://leetcode.com/problems/jump-game/
+1;Array and String;14;45;Jump Game II;MEDIUM;https://leetcode.com/problems/jump-game-ii/
+1;Array and String;15;274;H-Index;MEDIUM;https://leetcode.com/problems/h-index/
+1;Array and String;16;380;Insert Delete GetRandom O(1);MEDIUM;https://leetcode.com/problems/insert-delete-getrandom-o1/
+1;Array and String;17;238;Product of Array Except Self;MEDIUM;https://leetcode.com/problems/product-of-array-except-self/
+1;Array and String;18;134;Gas Station;MEDIUM;https://leetcode.com/problems/gas-station/
+1;Array and String;19;12;Integer to Roman;MEDIUM;https://leetcode.com/problems/integer-to-roman/
+1;Array and String;20;151;Reverse Words in a String;MEDIUM;https://leetcode.com/problems/reverse-words-in-a-string/
+1;Array and String;21;6;Zigzag Conversion;MEDIUM;https://leetcode.com/problems/zigzag-conversion/
+1;Array and String;22;135;Candy;HARD;https://leetcode.com/problems/candy/
+1;Array and String;23;42;Trapping Rain Water;HARD;https://leetcode.com/problems/trapping-rain-water/
+1;Array and String;24;68;Text Justification;HARD;https://leetcode.com/problems/text-justification/
+2;Hashmap;1;1;Two Sum;EASY;https://leetcode.com/problems/two-sum/
+2;Hashmap;2;242;Valid Anagram;EASY;https://leetcode.com/problems/valid-anagram/
+2;Hashmap;3;383;Ransom Note;EASY;https://leetcode.com/problems/ransom-note/
+2;Hashmap;4;205;Isomorphic Strings;EASY;https://leetcode.com/problems/isomorphic-strings/
+2;Hashmap;5;290;Word Pattern;EASY;https://leetcode.com/problems/word-pattern/
+2;Hashmap;6;202;Happy Number;EASY;https://leetcode.com/problems/happy-number/
+2;Hashmap;7;219;Contains Duplicate II;EASY;https://leetcode.com/problems/contains-duplicate-ii/
+2;Hashmap;8;49;Group Anagrams;MEDIUM;https://leetcode.com/problems/group-anagrams/
+2;Hashmap;9;128;Longest Consecutive Sequence;MEDIUM;https://leetcode.com/problems/longest-consecutive-sequence/
+3;Two Pointers;1;125;Valid Palindrome;EASY;https://leetcode.com/problems/valid-palindrome/
+3;Two Pointers;2;392;Is Subsequence;EASY;https://leetcode.com/problems/is-subsequence/
+3;Two Pointers;3;167;Two Sum II - Input Array Is Sorted;MEDIUM;https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/
+3;Two Pointers;4;11;Container With Most Water;MEDIUM;https://leetcode.com/problems/container-with-most-water/
+3;Two Pointers;5;15;3Sum;MEDIUM;https://leetcode.com/problems/3sum/
+4;Sliding Window;1;209;Minimum Size Subarray Sum;MEDIUM;https://leetcode.com/problems/minimum-size-subarray-sum/
+4;Sliding Window;2;3;Longest Substring Without Repeating Characters;MEDIUM;https://leetcode.com/problems/longest-substring-without-repeating-characters/
+4;Sliding Window;3;76;Minimum Window Substring;HARD;https://leetcode.com/problems/minimum-window-substring/
+4;Sliding Window;4;30;Substring with Concatenation of All Words;HARD;https://leetcode.com/problems/substring-with-concatenation-of-all-words/
+5;Matrix;1;36;Valid Sudoku;MEDIUM;https://leetcode.com/problems/valid-sudoku/
+5;Matrix;2;54;Spiral Matrix;MEDIUM;https://leetcode.com/problems/spiral-matrix/
+5;Matrix;3;48;Rotate Image;MEDIUM;https://leetcode.com/problems/rotate-image/
+5;Matrix;4;73;Set Matrix Zeroes;MEDIUM;https://leetcode.com/problems/set-matrix-zeroes/
+5;Matrix;5;289;Game of Life;MEDIUM;https://leetcode.com/problems/game-of-life/
+6;Linked List;1;21;Merge Two Sorted Lists;EASY;https://leetcode.com/problems/merge-two-sorted-lists/
+6;Linked List;2;141;Linked List Cycle;EASY;https://leetcode.com/problems/linked-list-cycle/
+6;Linked List;3;2;Add Two Numbers;MEDIUM;https://leetcode.com/problems/add-two-numbers/
+6;Linked List;4;19;Remove Nth Node From End of List;MEDIUM;https://leetcode.com/problems/remove-nth-node-from-end-of-list/
+6;Linked List;5;82;Remove Duplicates from Sorted List II;MEDIUM;https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/
+6;Linked List;6;61;Rotate List;MEDIUM;https://leetcode.com/problems/rotate-list/
+6;Linked List;7;86;Partition List;MEDIUM;https://leetcode.com/problems/partition-list/
+6;Linked List;8;92;Reverse Linked List II;MEDIUM;https://leetcode.com/problems/reverse-linked-list-ii/
+6;Linked List;9;25;Reverse Nodes in k-Group;HARD;https://leetcode.com/problems/reverse-nodes-in-k-group/
+6;Linked List;10;138;Copy List with Random Pointer;MEDIUM;https://leetcode.com/problems/copy-list-with-random-pointer/
+6;Linked List;11;146;LRU Cache;MEDIUM;https://leetcode.com/problems/lru-cache/
+7;Stack;1;20;Valid Parentheses;EASY;https://leetcode.com/problems/valid-parentheses/
+7;Stack;2;155;Min Stack;MEDIUM;https://leetcode.com/problems/min-stack/
+7;Stack;3;71;Simplify Path;MEDIUM;https://leetcode.com/problems/simplify-path/
+7;Stack;4;150;Evaluate Reverse Polish Notation;MEDIUM;https://leetcode.com/problems/evaluate-reverse-polish-notation/
+7;Stack;5;224;Basic Calculator;HARD;https://leetcode.com/problems/basic-calculator/
+8;Intervals;1;228;Summary Ranges;EASY;https://leetcode.com/problems/summary-ranges/
+8;Intervals;2;56;Merge Intervals;MEDIUM;https://leetcode.com/problems/merge-intervals/
+8;Intervals;3;57;Insert Interval;MEDIUM;https://leetcode.com/problems/insert-interval/
+8;Intervals;4;452;Minimum Number of Arrows to Burst Balloons;MEDIUM;https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/
+9;Binary Search;1;35;Search Insert Position;EASY;https://leetcode.com/problems/search-insert-position/
+9;Binary Search;2;74;Search a 2D Matrix;MEDIUM;https://leetcode.com/problems/search-a-2d-matrix/
+9;Binary Search;3;162;Find Peak Element;MEDIUM;https://leetcode.com/problems/find-peak-element/
+9;Binary Search;4;33;Search in Rotated Sorted Array;MEDIUM;https://leetcode.com/problems/search-in-rotated-sorted-array/
+9;Binary Search;5;34;Find First and Last Position of Element in Sorted Array;MEDIUM;https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/
+9;Binary Search;6;153;Find Minimum in Rotated Sorted Array;MEDIUM;https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/
+9;Binary Search;7;4;Median of Two Sorted Arrays;HARD;https://leetcode.com/problems/median-of-two-sorted-arrays/
+10;Binary Tree General;1;104;Maximum Depth of Binary Tree;EASY;https://leetcode.com/problems/maximum-depth-of-binary-tree/
+10;Binary Tree General;2;100;Same Tree;EASY;https://leetcode.com/problems/same-tree/
+10;Binary Tree General;3;226;Invert Binary Tree;EASY;https://leetcode.com/problems/invert-binary-tree/
+10;Binary Tree General;4;101;Symmetric Tree;EASY;https://leetcode.com/problems/symmetric-tree/
+10;Binary Tree General;5;112;Path Sum;EASY;https://leetcode.com/problems/path-sum/
+10;Binary Tree General;6;129;Sum Root to Leaf Numbers;MEDIUM;https://leetcode.com/problems/sum-root-to-leaf-numbers/
+10;Binary Tree General;7;105;Construct Binary Tree from Preorder and Inorder Traversal;MEDIUM;https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/
+10;Binary Tree General;8;106;Construct Binary Tree from Inorder and Postorder Traversal;MEDIUM;https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/
+10;Binary Tree General;9;117;Populating Next Right Pointers in Each Node II;MEDIUM;https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/
+10;Binary Tree General;10;114;Flatten Binary Tree to Linked List;MEDIUM;https://leetcode.com/problems/flatten-binary-tree-to-linked-list/
+10;Binary Tree General;11;173;Binary Search Tree Iterator;MEDIUM;https://leetcode.com/problems/binary-search-tree-iterator/
+10;Binary Tree General;12;222;Count Complete Tree Nodes;EASY;https://leetcode.com/problems/count-complete-tree-nodes/
+10;Binary Tree General;13;236;Lowest Common Ancestor of a Binary Tree;MEDIUM;https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/
+10;Binary Tree General;14;124;Binary Tree Maximum Path Sum;HARD;https://leetcode.com/problems/binary-tree-maximum-path-sum/
+11;Binary Tree BFS;1;102;Binary Tree Level Order Traversal;MEDIUM;https://leetcode.com/problems/binary-tree-level-order-traversal/
+11;Binary Tree BFS;2;637;Average of Levels in Binary Tree;EASY;https://leetcode.com/problems/average-of-levels-in-binary-tree/
+11;Binary Tree BFS;3;199;Binary Tree Right Side View;MEDIUM;https://leetcode.com/problems/binary-tree-right-side-view/
+11;Binary Tree BFS;4;103;Binary Tree Zigzag Level Order Traversal;MEDIUM;https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/
+12;Binary Search Tree;1;530;Minimum Absolute Difference in BST;EASY;https://leetcode.com/problems/minimum-absolute-difference-in-bst/
+12;Binary Search Tree;2;230;Kth Smallest Element in a BST;MEDIUM;https://leetcode.com/problems/kth-smallest-element-in-a-bst/
+12;Binary Search Tree;3;98;Validate Binary Search Tree;MEDIUM;https://leetcode.com/problems/validate-binary-search-tree/
+13;Heap;1;215;Kth Largest Element in an Array;MEDIUM;https://leetcode.com/problems/kth-largest-element-in-an-array/
+13;Heap;2;373;Find K Pairs with Smallest Sums;MEDIUM;https://leetcode.com/problems/find-k-pairs-with-smallest-sums/
+13;Heap;3;502;IPO;HARD;https://leetcode.com/problems/ipo/
+13;Heap;4;295;Find Median from Data Stream;HARD;https://leetcode.com/problems/find-median-from-data-stream/
+14;Divide and Conquer;1;108;Convert Sorted Array to Binary Search Tree;EASY;https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/
+14;Divide and Conquer;2;148;Sort List;MEDIUM;https://leetcode.com/problems/sort-list/
+14;Divide and Conquer;3;427;Construct Quad Tree;MEDIUM;https://leetcode.com/problems/construct-quad-tree/
+14;Divide and Conquer;4;23;Merge k Sorted Lists;HARD;https://leetcode.com/problems/merge-k-sorted-lists/
+15;Backtracking;1;77;Combinations;MEDIUM;https://leetcode.com/problems/combinations/
+15;Backtracking;2;46;Permutations;MEDIUM;https://leetcode.com/problems/permutations/
+15;Backtracking;3;17;Letter Combinations of a Phone Number;MEDIUM;https://leetcode.com/problems/letter-combinations-of-a-phone-number/
+15;Backtracking;4;39;Combination Sum;MEDIUM;https://leetcode.com/problems/combination-sum/
+15;Backtracking;5;22;Generate Parentheses;MEDIUM;https://leetcode.com/problems/generate-parentheses/
+15;Backtracking;6;79;Word Search;MEDIUM;https://leetcode.com/problems/word-search/
+15;Backtracking;7;52;N-Queens II;HARD;https://leetcode.com/problems/n-queens-ii/
+16;Graph General;1;200;Number of Islands;MEDIUM;https://leetcode.com/problems/number-of-islands/
+16;Graph General;2;130;Surrounded Regions;MEDIUM;https://leetcode.com/problems/surrounded-regions/
+16;Graph General;3;133;Clone Graph;MEDIUM;https://leetcode.com/problems/clone-graph/
+16;Graph General;4;399;Evaluate Division;MEDIUM;https://leetcode.com/problems/evaluate-division/
+16;Graph General;5;207;Course Schedule;MEDIUM;https://leetcode.com/problems/course-schedule/
+16;Graph General;6;210;Course Schedule II;MEDIUM;https://leetcode.com/problems/course-schedule-ii/
+17;Graph BFS;1;909;Snakes and Ladders;MEDIUM;https://leetcode.com/problems/snakes-and-ladders/
+17;Graph BFS;2;433;Minimum Genetic Mutation;MEDIUM;https://leetcode.com/problems/minimum-genetic-mutation/
+17;Graph BFS;3;127;Word Ladder;HARD;https://leetcode.com/problems/word-ladder/
+18;Trie;1;208;Implement Trie (Prefix Tree);MEDIUM;https://leetcode.com/problems/implement-trie-prefix-tree/
+18;Trie;2;211;Design Add and Search Words Data Structure;MEDIUM;https://leetcode.com/problems/design-add-and-search-words-data-structure/
+18;Trie;3;212;Word Search II;HARD;https://leetcode.com/problems/word-search-ii/
+19;Bit Manipulation;1;67;Add Binary;EASY;https://leetcode.com/problems/add-binary/
+19;Bit Manipulation;2;190;Reverse Bits;EASY;https://leetcode.com/problems/reverse-bits/
+19;Bit Manipulation;3;191;Number of 1 Bits;EASY;https://leetcode.com/problems/number-of-1-bits/
+19;Bit Manipulation;4;136;Single Number;EASY;https://leetcode.com/problems/single-number/
+19;Bit Manipulation;5;137;Single Number II;MEDIUM;https://leetcode.com/problems/single-number-ii/
+19;Bit Manipulation;6;201;Bitwise AND of Numbers Range;MEDIUM;https://leetcode.com/problems/bitwise-and-of-numbers-range/
+20;Math;1;9;Palindrome Number;EASY;https://leetcode.com/problems/palindrome-number/
+20;Math;2;66;Plus One;EASY;https://leetcode.com/problems/plus-one/
+20;Math;3;172;Factorial Trailing Zeroes;MEDIUM;https://leetcode.com/problems/factorial-trailing-zeroes/
+20;Math;4;69;Sqrt(x);EASY;https://leetcode.com/problems/sqrtx/
+20;Math;5;50;Pow(x, n);MEDIUM;https://leetcode.com/problems/powx-n/
+20;Math;6;149;Max Points on a Line;HARD;https://leetcode.com/problems/max-points-on-a-line/
+21;Kadane's Algorithm;1;53;Maximum Subarray;MEDIUM;https://leetcode.com/problems/maximum-subarray/
+21;Kadane's Algorithm;2;918;Maximum Sum Circular Subarray;MEDIUM;https://leetcode.com/problems/maximum-sum-circular-subarray/
+22;1D Dynamic Programming;1;70;Climbing Stairs;EASY;https://leetcode.com/problems/climbing-stairs/
+22;1D Dynamic Programming;2;198;House Robber;MEDIUM;https://leetcode.com/problems/house-robber/
+22;1D Dynamic Programming;3;139;Word Break;MEDIUM;https://leetcode.com/problems/word-break/
+22;1D Dynamic Programming;4;322;Coin Change;MEDIUM;https://leetcode.com/problems/coin-change/
+22;1D Dynamic Programming;5;300;Longest Increasing Subsequence;MEDIUM;https://leetcode.com/problems/longest-increasing-subsequence/
+23;Multidimensional Dynamic Programming;1;120;Triangle;MEDIUM;https://leetcode.com/problems/triangle/
+23;Multidimensional Dynamic Programming;2;64;Minimum Path Sum;MEDIUM;https://leetcode.com/problems/minimum-path-sum/
+23;Multidimensional Dynamic Programming;3;63;Unique Paths II;MEDIUM;https://leetcode.com/problems/unique-paths-ii/
+23;Multidimensional Dynamic Programming;4;5;Longest Palindromic Substring;MEDIUM;https://leetcode.com/problems/longest-palindromic-substring/
+23;Multidimensional Dynamic Programming;5;97;Interleaving String;MEDIUM;https://leetcode.com/problems/interleaving-string/
+23;Multidimensional Dynamic Programming;6;72;Edit Distance;MEDIUM;https://leetcode.com/problems/edit-distance/
+23;Multidimensional Dynamic Programming;7;123;Best Time to Buy and Sell Stock III;HARD;https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/
+23;Multidimensional Dynamic Programming;8;188;Best Time to Buy and Sell Stock IV;HARD;https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/
+23;Multidimensional Dynamic Programming;9;221;Maximal Square;MEDIUM;https://leetcode.com/problems/maximal-square/

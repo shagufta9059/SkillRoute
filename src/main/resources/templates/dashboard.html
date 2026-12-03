@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>SkillRoute Dashboard</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+<nav class="navbar navbar-dark bg-dark">
+    <div class="container">
+
+        <a class="navbar-brand" href="/dashboard">
+            SkillRoute
+        </a>
+
+        <form th:action="@{/logout}" method="post">
+            <button class="btn btn-outline-light">
+                Logout
+            </button>
+        </form>
+
+    </div>
+</nav>
+
+<div class="container py-5">
+
+    <h2>My learning dashboard</h2>
+
+    <p class="text-muted">
+        Track your learning progress.
+    </p>
+
+    <div class="row g-3 mt-3">
+
+        <div class="col-md-3">
+            <div class="card p-4">
+                <p>Active goals</p>
+                <h2 th:text="${activeGoals}">0</h2>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card p-4">
+                <p>Completed tasks</p>
+                <h2 th:text="${completedTasks + '/' + totalTasks}">
+                    0/0
+                </h2>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card p-4">
+                <p>Due revisions</p>
+                <h2 th:text="${dueRevisions}">0</h2>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card p-4">
+                <p>DSA problems solved</p>
+                <h2 th:text="${solvedProblems + '/' + totalProblems}">
+                    0/150
+                </h2>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="card p-4 mt-4">
+
+        <h4>Continue DSA practice</h4>
+
+        <div th:if="${nextProblemTitle != null}">
+
+            <p th:text="${nextProblemTitle}"></p>
+
+            <a th:href="@{/practice/topic/{id}(id=${nextTopicId})}"
+               class="btn btn-primary">
+                Continue practice
+            </a>
+
+        </div>
+
+        <div th:if="${nextProblemTitle == null}">
+            <p>No unstarted problems remaining.
+                Check your revision problems.</p>
+        </div>
+
+    </div>
+
+    <div class="card p-4 mt-4">
+
+        <h4>Quick navigation</h4>
+
+        <div class="d-flex flex-wrap gap-2 mt-3">
+
+            <a href="/goals"
+               class="btn btn-outline-primary">
+                My goals
+            </a>
+
+            <a href="/practice"
+               class="btn btn-outline-primary">
+                DSA practice
+            </a>
+
+            <a href="/mistakes/revisions"
+               class="btn btn-outline-primary">
+                Due revisions
+            </a>
+
+            <a href="/"
+               class="btn btn-outline-primary">
+                Learning journal
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

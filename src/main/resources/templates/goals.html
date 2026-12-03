@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>My Goals | SkillRoute</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+<nav class="navbar navbar-dark bg-dark">
+    <div class="container">
+
+        <a class="navbar-brand" th:href="@{/goals}">
+            SkillRoute
+        </a>
+
+        <div class="d-flex gap-2 flex-wrap">
+
+            <a th:href="@{/}" class="btn btn-outline-light">
+                Learning Journal
+            </a>
+
+            <a th:href="@{/mistakes/revisions}"
+               class="btn btn-outline-light">
+                Due Revisions
+            </a>
+
+            <form th:action="@{/logout}" method="post">
+                <button type="submit" class="btn btn-outline-light">
+                    Logout
+                </button>
+            </form>
+
+        </div>
+    </div>
+</nav>
+
+<div class="container py-5">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+
+        <div>
+            <h2>My learning goals</h2>
+
+            <p class="text-muted">
+                Turn learning into real skills.
+            </p>
+        </div>
+
+        <a th:href="@{/goals/new}" class="btn btn-primary">
+            + New Goal
+        </a>
+
+    </div>
+
+    <div th:if="${#lists.isEmpty(goals)}"
+         class="card border-0 shadow-sm text-center p-5">
+
+        <h4>Start your learning journey</h4>
+
+        <p class="text-muted">
+            Create your first goal and begin building your skills.
+        </p>
+
+        <div>
+            <a th:href="@{/goals/new}" class="btn btn-primary">
+                Create your first goal
+            </a>
+        </div>
+
+    </div>
+
+    <div class="row g-4">
+
+        <div class="col-md-6 col-lg-4"
+             th:each="goal : ${goals}">
+
+            <div class="card h-100 shadow-sm border-0">
+
+                <div class="card-body">
+
+                    <span class="badge mb-3"
+                          th:classappend="${goal.status.name() == 'COMPLETED'
+                          ? 'bg-success' : (goal.status.name() == 'IN_PROGRESS'
+                          ? 'bg-primary' : 'bg-secondary')}"
+                          th:text="${#strings.replace(goal.status.name(), '_', ' ')}">
+                    </span>
+
+                    <h4 th:text="${goal.title}"></h4>
+
+                    <p class="text-muted"
+                       style="white-space: pre-wrap; overflow-wrap: anywhere;"
+                       th:text="${goal.description}">
+                    </p>
+
+                    <p>
+                        <strong>Target date:</strong>
+
+                        <span th:text="${goal.targetDate != null
+                              ? goal.targetDate : 'Not set'}">
+                        </span>
+                    </p>
+
+                </div>
+
+                <div class="card-footer bg-white border-0 d-flex gap-2 flex-wrap">
+
+                    <a th:href="@{/goals/{id}(id=${goal.id})}"
+                       class="btn btn-primary btn-sm">
+                        Open Roadmap
+                    </a>
+
+                    <a th:href="@{/goals/edit/{id}(id=${goal.id})}"
+                       class="btn btn-outline-primary btn-sm">
+                        Edit
+                    </a>
+
+                    <form th:action="@{/goals/delete/{id}(id=${goal.id})}"
+                          method="post"
+                          onsubmit="return confirm('Delete this goal and all its associated learning records?')">
+
+                        <button type="submit"
+                                class="btn btn-outline-danger btn-sm">
+                            Delete
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

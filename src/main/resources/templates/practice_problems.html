@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Practice Problems - SkillRoute</title>
+</head>
+<body>
+
+<a th:href="@{/practice}">All Topics</a>
+
+<h1 th:text="${topic.name}"></h1>
+
+<p>
+    Progress:
+    <span th:text="${progressPercentage + '%'}"></span>
+</p>
+
+<div th:if="${nextProblem != null}">
+    <h3>Recommended Next Question</h3>
+
+    <a th:href="${nextProblem.practiceUrl}"
+       th:text="${nextProblem.title}"
+       target="_blank"
+       rel="noopener noreferrer">
+    </a>
+</div>
+
+<div th:if="${!revisionProblems.isEmpty()}">
+    <h3>Questions to Revise</h3>
+
+    <div th:each="problem : ${revisionProblems}">
+        <a th:href="${problem.practiceUrl}"
+           th:text="${problem.title}"
+           target="_blank"
+           rel="noopener noreferrer">
+        </a>
+    </div>
+</div>
+
+<hr>
+
+<div th:each="problem : ${problems}">
+
+    <h3 th:text="${problem.title}"></h3>
+
+    <p th:text="${problem.difficulty}"></p>
+
+    <a th:href="${problem.practiceUrl}"
+       target="_blank"
+       rel="noopener noreferrer">
+        Solve on LeetCode
+    </a>
+
+    <form th:action="@{/practice/progress/{id}(id=${problem.id})}"
+          method="post">
+
+        <select name="status">
+
+            <option th:each="status : ${T(com.Blogging.BloggingProject.model.PracticeProgress.Status).values()}"
+                    th:value="${status.name()}"
+                    th:text="${status.name()}"
+                    th:selected="${progress.getOrDefault(problem.id, T(com.Blogging.BloggingProject.model.PracticeProgress.Status).NOT_STARTED) == status}">
+            </option>
+
+        </select>
+
+        <button type="submit">Save Progress</button>
+
+    </form>
+
+    <hr>
+
+</div>
+
+<div th:if="${nextTopic != null}">
+
+    <h3>Recommended Next Topic</h3>
+
+    <a th:href="@{/practice/topic/{id}(id=${nextTopic.id})}"
+       th:text="${nextTopic.name}">
+    </a>
+
+</div>
+
+<p th:if="${progressPercentage == 100 and nextTopic == null}">
+    Topic completed.
+</p>
+
+</body>
+</html>

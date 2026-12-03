@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Create Goal | SkillRoute</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+<div class="container py-5">
+
+    <div class="card shadow-sm border-0 mx-auto"
+         style="max-width: 650px;">
+
+        <div class="card-body p-4">
+
+            <h2>Create a learning goal</h2>
+
+            <p class="text-muted">
+                What skill do you want to develop?
+            </p>
+
+            <form th:action="@{/goals/save}"
+                  th:object="${goalRequest}"
+                  method="post">
+
+                <div class="mb-3">
+                    <label for="title" class="form-label">
+                        Goal title
+                    </label>
+
+                    <input type="text"
+                           th:field="*{title}"
+                           class="form-control"
+                           placeholder="Become a Java developer"
+                           maxlength="150"
+                           required>
+
+                    <div class="text-danger"
+                         th:errors="*{title}"></div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="description" class="form-label">
+                        Description
+                    </label>
+
+                    <textarea th:field="*{description}"
+                              class="form-control"
+                              rows="5"
+                              maxlength="2000"
+                              placeholder="What do you want to achieve?">
+                    </textarea>
+
+                    <div class="text-danger"
+                         th:errors="*{description}"></div>
+                </div>
+
+                <div class="mb-4">
+                    <label for="targetDate" class="form-label">
+                        Target date (optional)
+                    </label>
+
+                    <input type="date"
+                           th:field="*{targetDate}"
+                           class="form-control">
+
+                    <div class="text-danger"
+                         th:errors="*{targetDate}"></div>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Create Goal
+                </button>
+
+                <a th:href="@{/goals}"
+                   class="btn btn-secondary">
+                    Cancel
+                </a>
+
+            </form>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
