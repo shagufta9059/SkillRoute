@@ -111,6 +111,18 @@ export default function Login() {
           </Link>
         </p>
 
+        <p className="mt-6 pt-4 border-t border-slate-100 text-center text-sm text-slate-500">
+          Built by{' '}
+          <a
+            href="https://github.com/shagufta9059/SkillRoute"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-sky-500 hover:text-sky-600 hover:underline"
+          >
+            Shagufta
+          </a>
+        </p>
+
       </form>
     </div>
   )
